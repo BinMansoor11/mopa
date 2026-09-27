@@ -49,3 +49,4 @@
     - Did the universe create itself or did we create it? 
     - None of these explanations would make any sense at all, and all of these explanations are not logical.
  *So, What is the most rational explanation for a universe operating according to this precise system?*
+
