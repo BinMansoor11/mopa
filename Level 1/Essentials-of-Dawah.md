@@ -4,9 +4,85 @@
 
 ## Da’wah Essentials:
 
-### Module 1:
 
-- Da’wah, to invite
+# Da'wah Essentials — Lesson One
+
+* What does the word Da'wah mean?
+
+* It means for someone to invite another person.
+
+* And when we use it in the Islamic context, it means inviting people to Islam.
+
+* And God Almighty commanded us to do so in the Noble Quran, as He said:
+
+* "And let there be among you a group who invite to goodness and join what is right and forbid what is wrong. Those are the successful ones."
+
+## What is the Virtue of Da'wah?
+
+* Know that the virtue of calling to God is very great.
+
+* The Messenger of Allah, peace be upon him, said:
+
+* "Whoever calls to guidance will have a reward similar to the rewards of those who follow him without that diminishing their rewards at all."
+
+* Narrated by Muslim.
+
+* If a person is guided at your hands, you will have a reward like theirs every time they pray, fast, give charity, perform pilgrimage, and do good deeds.
+
+## The Consequence of Not Calling to the Truth
+
+* On the other hand, we would like to know the consequence for those who do not call to the truth.
+
+* We mention here one of the most important stories that God Almighty told us in the Quran, which is the story of the people of Sabbath.
+
+* There was a village by the sea, and its people were engaged in fishing and were committing many sins.
+
+* God forbade them from fishing on Saturday and allowed it for them on other days.
+
+* It was a trial for them and a test.
+
+* They found no fish to catch, but when it was Saturday, fishes came to their seashore.
+
+* So some people resorted to deceit and trickery to make permissible what God had forbidden.
+
+* And they schemed to catch them by setting their nets on Friday, so the fishes would get caught in them on Saturday, and they would catch them on Sunday.
+
+* The people of this village divided into three groups.
+
+* Among them were those who circumvented what God prohibited with the slightest of tricks.
+
+* And among them were those who called to righteousness and forbade wrongdoing.
+
+* As for the third group, they neither committed the forbidden acts nor advised others, but performed their worship and tended to their personal matters.
+
+* They said to those who called to righteousness:
+
+* "Why do you advise a people whom God will destroy or punish with a severe punishment?"
+
+* Those who called to the truth replied to them, saying:
+
+* "As an excuse before your Lord, and perhaps they may fear Him."
+
+* And God Almighty mentioned in His Book that among those three groups, only those who were promoting good and preventing wrongdoing were saved.
+
+## Conclusion
+
+* In conclusion, Allah the Almighty said in Surah Al-Asr, which is a great surah:
+
+* "In the name of Allah, the Most Gracious, the Most Merciful.
+
+* By time, indeed mankind is in loss,
+
+* Except for those who believe and do righteous deeds,
+
+* And enjoin each other to truth,
+
+* And enjoin each other to patience."
+
+* It is not enough for a person to possess faith and do good deeds.
+
+* If we want to escape loss in this world and the hereafter, we must also exhibit patience while inviting and spreading the truth and urging people to follow it.
+
 
 ### Module 2: 
 
