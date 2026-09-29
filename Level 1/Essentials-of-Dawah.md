@@ -224,4 +224,67 @@
 
 * So what is the most rational explanation for a universe operating according to this precise system?
 
+# Da'wah Essentials — Lesson Four
+
+## The Most Logical Explanation
+
+* First course, Da'wah Essentials, lesson 4.
+
+* The most logical explanation for the existence of an organized and systematic universe that operates according to rules and systems that do not exceed their set boundaries and do not deviate from their path is that this universe operates according to an intelligent design that leaves thoughts in wonder.
+
+## The Example of the Archaeologist
+
+* I want you to contemplate with me an example of an archaeologist digging in the sand.
+
+* And this researcher comes across a piece of pottery.
+
+* This archaeologist does not need to see the civilization that made that pottery piece because the existence of this pottery piece is strong evidence of the existence of that civilization.
+
+* Not only that, but scientists are often able to tell us many facts about the level of development and technology of that civilization just by examining this pottery piece.
+
+* An archaeologist would not say that this piece of pottery was formed due to a series of random events such as strong winds and heavy thunderstorms.
+
+* This talk will never be accepted as a rational logical explanation.
+
+## The Intelligent Designer
+
+* So we can say that this world, existence, and all creatures on this planet, the entire universe confirms that there must be an intelligent designer behind all these events.
+
+* This is the inevitable conclusion of the logical mind.
+
+* To understand more about this intelligent designer, we need to understand something very important about this universe, which is that the universe is limited and confined.
+
+* It cannot resemble its creator and they cannot be one and the same.
+
+* The creator of the universe must be different from the universe itself.
+
+## Who Created the Creator?
+
+* The reason is simply that if the nature of the universe and its creator were one and the same, the result would be more of it.
+
+* And the question continues to be asked, who created that creator?
+
+## The Example of the Table
+
+* Imagine that I wanted to lift a table, but I couldn't do it on my own.
+
+* So I will ask for help to lift the table and someone will agree to help on the condition that another person assists him, and that other person will agree to help saying, "I will not help you unless someone else helps me."
+
+* Imagine if everyone required this condition, what would happen to the table?
+
+* The table would never move, never be lifted and would remain in its place.
+
+## The Creator Must Be Distinct and Unique
+
+* So let's go back to the example of the creator who created the creator.
+
+* If there is a creator who creates his creator, what will happen?
+
+* Just like the table will never be lifted.
+
+* Then nothing would be created at all and there wouldn't be any creators, but there are creators and we can see them.
+
+* Therefore, there must be a point where this chain stops because in the end someone has to say, "Yes, I will help you lift the table."
+
+* So the creator must be distinct and unique, different in nature from the universe.
 
