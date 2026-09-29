@@ -1,14 +1,14 @@
 # Messengers of Peace: Da’wah Course
 
-## **Level One**
+### Level One
 
-### Da’wah Essentials:
+## Da’wah Essentials:
 
-***Module 1***:
+### Module 1:
 
 - Da’wah, to invite
 
-***Module 2***: 
+### Module 2: 
 
 - What went wrong when narrator started Da’wah.
 - He was mentioning stories from Qur’an, stories of prophets. Also, of heaven, hell and the day of judgement.
@@ -28,7 +28,7 @@
     - Prophethood: And then end with the discussion about prophethood, and what it requires from the knowledge of the science of the prophecy of Muhammad (peace be upon him) through revelation
 
 
-***Module 3***: 
+### Module 3: 
 
 - When you talk to someone and invite them, you must agree with them at the outset that reasoned and sound logic should be use as common ground for dialogue to understand the world through it.
 - Example: "The man with the red pants", man wearing the red shorts rang the bell and said, I came to read the Electricity meter to issue the bill, what will you say to him? you'll kick him out. 
@@ -49,4 +49,9 @@
     - Did the universe create itself or did we create it? 
     - None of these explanations would make any sense at all, and all of these explanations are not logical.
  *So, What is the most rational explanation for a universe operating according to this precise system?*
+
+
+### Module 4:
+
+
 
