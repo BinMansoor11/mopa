@@ -1,10 +1,3 @@
-# Messengers of Peace: Da’wah Course
-
-### Level One
-
-## Da’wah Essentials:
-
-
 # Da'wah Essentials — Lesson One
 
 * What does the word Da'wah mean?
