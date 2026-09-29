@@ -83,6 +83,8 @@
 
 * If we want to escape loss in this world and the hereafter, we must also exhibit patience while inviting and spreading the truth and urging people to follow it.
 
+
+
 # Da'wah Essentials — Lesson Two
 
 ## Introduction
@@ -125,7 +127,7 @@
 
 ## Developing the GORAP Method
 
-* And the advice of this scholar encouraged me to develop a new method in a da called GORAP.
+* And the advice of this scholar encouraged me to develop a new method in a da'wah called GORAP.
 
 * The discussion will begin with how we know that God exists.
 
@@ -137,5 +139,96 @@
 
 ## Conclusion
 
-* And with this we reach the conclusion of the mentioned da methodology and I will explain it in detail in the upcoming videos, God willing.
+* And with this we reach the conclusion of the mentioned da'wah methodology and I will explain it in detail in the upcoming videos, God willing.
+
+
+
+# Da'wah Essentials — Lesson Three
+
+## Common Ground for Dialogue
+
+* First Course Da'wah Essentials, lesson three.
+
+* When you talk to someone and invite them, you must agree with them at the outset that reasoned and sound logic should be used as common ground for dialogue to understand the world through it.
+
+* I often give an example that I call the man with the red pants.
+
+## The Man with the Red Pants
+
+* What if a man wearing red shorts knocked on your door saying, "I came to read the electricity meter to issue the bill."
+
+* What will you say to him?
+
+* You will kick him out.
+
+* Why will you do that?
+
+* Because the worker who reads the electricity meter does not come wearing red shorts.
+
+* You will notice that someone from the electricity company would be wearing a uniform and perhaps carrying some equipment.
+
+* And then you would say to him, "Please go ahead."
+
+* So what mechanism do you use to reach this understanding?
+
+## Using Common Sense
+
+* We would agree that it is common sense.
+
+* If we follow this thinking in daily life, let alone when it comes to more important things.
+
+* Just like any religion we must follow.
+
+* Shouldn't we also use reason and common sense?
+
+* Or should we follow what our ancestors said?
+
+* Certainly it's obvious for us to use common sense.
+
+## Looking at the Universe
+
+* So after agreeing on that I will ask them to look at the world and look at the universe and look at everything around us.
+
+* Doesn't it seem that our world is in an organized universe that operates according to an amazing system with complex laws?
+
+* Don't we find within the universe and within the world patterns which repeat over?
+
+* Think about the size of the earth.
+
+* If the earth were much larger or much smaller, then the force of gravity would be either very large or very small.
+
+* Think even about the composition of gases in our atmosphere.
+
+* We have the right mix of oxygen, carbon dioxide, and nitrogen.
+
+* The balance of these gases is very important for its existence.
+
+* It's like a music box.
+
+* And when we think about the vastness of space, this kind of precision becomes even more amazing.
+
+## Signs of Design
+
+* There are examples like this that repeat over and over again in ourselves, within the animal kingdom, and throughout the universe.
+
+* And do not the various forces operating within this universe indicate the existence of an extremely intelligent designer?
+
+* Consider the universe and this world we live in.
+
+* Doesn't common sense tell us that if we see the universe, it operates according to different laws, stable systems, and established patterns that someone created those systems and different forces.
+
+* Isn't that logical?
+
+## The Most Rational Explanation
+
+* Is it logical to say that this is the result of a random event?
+
+* Did the universe create itself or did we create it?
+
+* None of these explanations would make any sense at all.
+
+* And all these explanations are not logical.
+
+* So what is the most rational explanation for a universe operating according to this precise system?
+
 
