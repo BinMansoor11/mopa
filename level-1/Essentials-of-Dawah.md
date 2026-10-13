@@ -1,17 +1,16 @@
 ## Table of Contents
 
-1. [Lesson 1](#lesson-1)
-2. [Lesson 2](#lesson-2)
-3. [Lesson 3](#lesson-3)
-4. [Lesson 4](#lesson-4)
-5. [Lesson 5](#lesson-5)
-6. [Lesson 6](#lesson-6)
-7. [Lesson 7](#lesson-7)
-8. [Lesson 8](#lesson-8)
-9. [Lesson 9](#lesson-9)
-10. [Lesson 10](#lesson-10)
-11. [Lesson 11](#lesson-11)
-
+1. [Lesson One](#dawah-essentials--lesson-one)
+2. [Lesson Two](#dawah-essentials--lesson-two)
+3. [Lesson Three](#dawah-essentials--lesson-three)
+4. [Lesson Four](#dawah-essentials--lesson-four)
+5. [Lesson Five](#dawah-essentials--lesson-five)
+6. [Lesson Six](#dawah-essentials--lesson-six)
+7. [Lesson Seven](#dawah-essentials--lesson-seven)
+8. [Lesson Eight](#dawah-essentials--lesson-eight)
+9. [Lesson Nine](#dawah-essentials--lesson-nine)
+10. [Lesson Ten](#dawah-essentials--lesson-ten)
+11. [Lesson Eleven](#dawah-essentials--lesson-eleven)
 
 # Da'wah Essentials — Lesson One
 
