@@ -1,3 +1,9 @@
+# Da'wah Essentials
+
+In this course you will learn Introduction to da’wah: definition, rulings, benefits, pitfalls, and the GORAP framework.
+
+[Course Book](../learning-material/1.%20Essentials%20of%20dawah.pdf)
+
 ## Table of Contents
 
 1. [Lesson One](#dawah-essentials--lesson-one)
