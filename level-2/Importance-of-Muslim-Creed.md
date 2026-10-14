@@ -12,11 +12,6 @@ This course explains the importance, meaning, and categories of Tawheed, with pr
 4. [Lesson Four](#dawah-essentials--lesson-four)
 5. [Lesson Five](#dawah-essentials--lesson-five)
 6. [Lesson Six](#dawah-essentials--lesson-six)
-7. [Lesson Seven](#dawah-essentials--lesson-seven)
-8. [Lesson Eight](#dawah-essentials--lesson-eight)
-9. [Lesson Nine](#dawah-essentials--lesson-nine)
-10. [Lesson Ten](#dawah-essentials--lesson-ten)
-11. [Lesson Eleven](#dawah-essentials--lesson-eleven)
 
 # The Importance of Muslim Creed — Lesson One
 
