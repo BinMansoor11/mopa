@@ -284,4 +284,100 @@ give me again
 
 * And this is what makes us succeed and excel in the mission and follow the example of the Prophet, peace be upon him.
 
- 
+# The Importance of Islamic Creed — Lesson Five
+
+## Our Reference in Learning the Creed
+
+* What is our reference in learning the Creed?
+
+* The answer is the Quran and the Sunnah, as God has clearly explained the Creed to us in His Book, while His Prophet Muhammad, peace be upon him, explained matters of the Creed to his companions in full detail.
+
+* If you ask the majority of Muslims from different sects, regardless of their doctrines, about their reference for understanding the Creed, they will also tell you it is the Quran and the Sunnah.
+
+* To distinguish the correct doctrine from the false one, we must refer to the understanding of the companions who received the explanation of the doctrine directly from the Prophet at the time of the Revelation, peace and blessings be upon him.
+
+* As he said in the hadith, "I have left you on a clear path. Its night is like its day. No one deviates from it after me except one who is doomed."
+
+* And in another hadith from Malik, it has reached him that the Messenger of God, peace be upon him, said, "I have left with you two matters which, if you hold on to them, you will not go astray: the Book of God and the Sunnah of His Prophet."
+
+* And when we refer back to the understanding of the companions on matters and issues of Creed, we find that they never differed in its fundamentals due to their clear and firm understanding.
+
+## Secondary Sources for Understanding Faith
+
+* Are there other sources that guide us to the correct understanding of Faith? The answer is yes.
+
+* We have two secondary sources that lead us to understand it, and they are the innate nature and sound reasoning.
+
+* As evidenced by his saying, peace be upon him, "Every newborn is born upon the innate nature, but his parents make him Jewish or Christian."
+
+* Just as a child's body responds to the natural laws that God has instilled in it, we also see it inherently believing in the existence of its Creator and Lord.
+
+## The Importance of Intellect and Sound Reasoning
+
+* In addition to innate nature, God distinguished humans with the gift of intellect and granted it a high status in Islam, as this blessing enables them to seek knowledge and discern between truth and falsehood.
+
+* God Almighty said in His Book, "We have certainly revealed to you a book in which is your mention. Then will you not reason?"
+
+* It is by reason that we may recognize right from wrong, as mentioned in the Holy Book and as is known to the innate disposition that God has placed in the human soul.
+
+* Ibn Taymiyyah said that reason is a condition in the knowledge of sciences, the perfection and rectitude of deeds, and through it, knowledge and action are perfected.
+
+* But it is not independent in that regard. Rather, it is an instinct in the soul and a force within it, akin to the power of sight in the eye.
+
+* When connected with the light of faith and the Quran, it is like the light of the eye when connected with the light of the sun and fire.
+
+* And if it is on its own, it cannot perceive the things that are beyond its grasp alone.
+
+## Following the Quran and Sunnah
+
+* In the end, we can say that innate nature and sound mind are among God's blessings that pave the way to reaching the truth.
+
+* However, we certainly cannot rely on them alone as independent references for seeking knowledge.
+
+* Rather, we should guide reason and innate disposition according to the teachings of the Quran and Sunnah.
+
+# The Importance of Muslim Creed — Lesson Six
+
+## The Path to Purifying and Refining the Soul
+
+* The path to purifying and refining the soul is clearly and completely outlined in the Quran and Sunnah, and it is easy for those who sincerely intend it.
+
+* The way to this path is paved for everyone through three means: one, purification of the soul from its diseases and vile morals; two, drawing closer to God by performing the obligatory acts; three, drawing closer to God through voluntary acts.
+
+* Achieving monotheism for God alone is undoubtedly the fundamental building block for self-purification and the path to achieving worldly and eternal happiness.
+
+* Allah Almighty said, "He has succeeded who purifies himself," meaning he has succeeded and gained who cleanses and purifies himself from polytheism and disbelief.
+
+## Diversions from the Truth
+
+* So the question that should be raised, which many people do not pay attention to, is: what are the diversions from the truth?
+
+* Following desires and whims and imitation of improper actions is what has misled many people, not because they did not believe in the existence of God, but because the main reason for deviation and aversion is ignorance.
+
+* When a man is ignorant of Islam, he absorbs any other thought. Thus, the seeker of truth should study Islam from its pure sources.
+
+* Whoever is sincere to the truth and avoids distractions will find the religion of God Almighty.
+
+## The Relationship Between Faith and Actions
+
+* The foundation of a person's Islam stems from what is in their heart and beliefs, so Islam has placed great emphasis on the nature and manner of faith in Allah Almighty.
+
+* In Islam's perspective, faith means that the outward matches the inward.
+
+* It does not mean faith is only what the heart is committed to internally, but this faith should also apply to outward actions.
+
+* Faith is a guiding force because it defines a person's direction, goal, and path.
+
+* A person's behavior, morals, and actions are a reflection of their beliefs in real life and daily conduct.
+
+* The love and dislike of the human soul for certain matters are measured by the extent of its belief in them, for belief necessitates the heart's submission and affirmation of the truth.
+
+* And so, the more faith increases in a person's heart, the greater their dislike and disassociation from bad morals and actions, and the greater their love for goodness and righteous deeds in their heart.
+
+* Allah Almighty said, "And know that among you is the Messenger of Allah. If he were to obey you in much of the matter, you would be in difficulty. But Allah has made faith beloved to you and adorned it in your hearts, and made disbelief, immorality, and disobedience hateful to you. Those are the rightly guided."
+
+## The Mark of True Faith
+
+* Thus, faith illuminates the path, determines a person's direction, and makes their true purpose known.
+
+* The mark of true faith is acting upon it. 
