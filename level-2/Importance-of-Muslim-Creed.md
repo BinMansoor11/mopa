@@ -2,7 +2,7 @@
 
 This course explains the importance, meaning, and categories of Tawheed, with prerequisites and recommended readings.
 
-[Course Book](../learning-material/2.%20Importanc%20o%20Islami%20Creed.pdf)
+[Course Book](../learning-material/2.%20Importance%20of%20Islamic%20Creed.pdf)
 
 
 # The Importance of Muslim Creed — Lesson One
