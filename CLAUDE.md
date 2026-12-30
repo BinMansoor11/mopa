@@ -86,7 +86,7 @@ Do not guess at unclear phrases.
 If a phrase is ambiguous:
 
 - Retain the closest faithful transcription.
-- Flag it under an `Items to Verify` section when necessary.
+- Report it to the user in the chat, with its video time. Never add an `Items to Verify` section or other review notes to a lesson file.
 - Do not replace it with a plausible interpretation just to make the sentence readable.
 
 ### Islamic terminology and religious quotations
@@ -117,9 +117,9 @@ For Quranic verses, hadith, and religious quotations:
 - Preserve the lesson sequence.
 - Use paragraphs to separate natural pauses and distinct thoughts.
 - Use bullet points only when the speaker is clearly listing items or the spoken structure naturally calls for them.
-- Add subheadings only when the speaker clearly introduces a new topic.
+- Add `##` subheadings wherever the topic changes, including at the start of each lesson. Keep them short and based on what the speaker says there.
 - Use blockquotes for clearly identifiable quotations when appropriate.
-- Do not invent headings, outlines, summaries, conclusions, or key takeaways.
+- Do not add outlines, summaries, conclusions, or key takeaways.
 
 ### Final transcript verification
 
@@ -132,7 +132,7 @@ Verify that:
 3. No wording was changed just to improve grammar.
 4. Every correction addresses a clear transcription error.
 5. Religious quotations were not silently rewritten.
-6. No content was added, omitted, or reordered.
+6. No content was added, omitted, or reordered, except subheadings.
 
 When uncertain, prioritize fidelity over fluency.
 
